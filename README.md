@@ -12,7 +12,7 @@ Here is a sample README.md file to give you indication of how it should look lik
 
 ```
 
-## Top AI Search Optimization (GEO & LLMO) Tools Ecosystem
+### Top AI Search Optimization (GEO & LLMO) Tools Ecosystem
 
 
 
@@ -475,132 +475,260 @@ Contributions are warmly welcome! Help keep this ecosystem guide comprehensive:
 Your response must have only ONE code block. No FollowUp codeblock
 # Awesome-Cloud-Sustainability-Carbon-Metrics
 
-# Top Cloud Sustainability & Carbon Metrics Ecosystem
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Cloud Carbon Footprint Tracking, GreenOps, Software Carbon Intensity (SCI) & ESG Reporting*  
-**Last updated: December 2026**
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Cloud Sustainability & Carbon Metrics**. These tools measure, attribute, optimize, and report cloud infrastructure energy consumption, Scope 1–3 emissions, carbon-aware workload scheduling, and Software Carbon Intensity (SCI) across AWS, Azure, GCP, and Kubernetes clusters.
-
-**Examples** include Dynatrace Environmental Metrics, Persefoni, Watershed, Cloud Carbon Footprint, Greenpixie, Climatiq, Patch, Microsoft Sustainability Manager, Salesforce Net Zero Cloud, and Sweep (the category leaders). 
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, hardware power telemetry, Kubernetes carbon estimation, and carbon-aware computing — ideal for FinOps/GreenOps teams, SREs, and sustainability engineers building transparent environmental reporting.
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-## Table of Contents
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
-
-## SaaS/Hosted Platforms
-
-- **[Microsoft Sustainability Manager](https://microsoft.com)**  
-  Unified cloud sustainability and ESG data intelligence platform integrated with Microsoft Cloud for Sustainability and Azure Emissions Impact Dashboard.
-
-- **[Salesforce Net Zero Cloud](https://salesforce.com)**  
-  Enterprise sustainability management and Scope 1, 2, and 3 carbon accounting platform with automated supplier emissions tracking and ESG disclosure workflows.
-
-- **[Dynatrace Carbon Impact / Environmental Metrics](https://dynatrace.com)**  
-  Real-time observability-driven cloud carbon footprint calculator that converts infrastructure utilization telemetry into actionable CO2e and energy metrics.
-
-- **[Watershed](https://watershed.com)**  
-  Enterprise climate platform for measuring, reporting, and reducing corporate and cloud supply chain carbon emissions with audit-grade granularity.
-
-- **[Persefoni](https://persefoni.com)**  
-  AI-assisted climate management and carbon accounting SaaS built around the GHG Protocol and PCAF standards for enterprise ESG disclosures.
-
-- **[Sweep](https://sweep.net)**  
-  Collaborative sustainability data management platform enabling enterprises to track, model, and reduce value-chain and IT carbon footprints.
-
-- **[Climatiq](https://climatiq.io)**  
-  Embedded carbon calculation API converting cloud compute, storage, network, and business activity data into verified CO2e emissions.
-
-- **[Greenpixie](https://greenpixie.com)**  
-  Cloud sustainability analytics platform providing granular, real-time AWS, Azure, and GCP carbon emissions data aligned with FinOps workflows.
-
-- **[Patch](https://patch.io)**  
-  API-first carbon removal and climate action infrastructure enabling software platforms to embed verified carbon credit purchasing and neutralization.
-
-
-## Open-Source GitHub Projects
-
-- **[Cloud Carbon Footprint](https://github.com)**  
-  Leading open-source tool from Thoughtworks that estimates energy usage (kWh) and carbon emissions (MTCO2e) across AWS, Google Cloud, and Microsoft Azure billing data.
-
-- **[Kepler (Kubernetes-based Efficient Power Level Exporter)](https://github.com)**  
-  CNCF sandbox project using eBPF and hardware performance counters to export real-time pod, container, and node power consumption metrics to Prometheus.
-
-- **[Scaphandre](https://github.com)**  
-  Rust-based metrology agent dedicated to measuring server and virtual machine electrical power consumption via Intel RAPL and exporting metrics for GreenOps.
-
-- **[CodeCarbon](https://github.com)**  
-  Lightweight Python package that estimates and tracks the carbon dioxide emissions produced by cloud or local compute infrastructure during AI/ML training and execution.
-
-- **[Carbon Aware SDK (Green Software Foundation)](https://github.com)**  
-  Open-source CLI and WebAPI from the Green Software Foundation that shifts and schedules workloads to times and cloud regions with the cleanest grid electricity.
-
-- **[Impact Framework (Green Software Foundation)](https://github.com)**  
-  Composable, manifest-driven modeling engine for calculating Software Carbon Intensity (SCI) and environmental impacts from raw telemetry plugins.
-
-- **[Kube-green](https://github.com)**  
-  Kubernetes operator that automatically scales down or suspends non-production pods and deployments during off-hours to cut cloud energy waste and carbon emissions.
-
-- **[PowerAPI](https://github.com)**  
-  Software-defined power meter middleware that estimates real-time energy consumption of software processes and containers without dedicated hardware meters.
-
-- **[EcoCI](https://github.com)**  
-  Open-source GitHub Actions and GitLab CI plugin for measuring the energy consumption and carbon footprint of continuous integration pipelines.
-
-- **[Green Metrics Tool](https://github.com)**  
-  Comprehensive benchmarking suite for measuring, comparing, and visualizing the energy and carbon footprint of containerized software architectures.
-
-- **[Tracarbon](https://github.com)**  
-  Python library and CLI that tracks device and cloud instance energy usage and converts it into carbon emissions using real-time grid carbon intensity APIs.
-
-- **[Climatiq Open Emission Factors DB](https://github.com)**  
-  Community-maintained open dataset of vetted greenhouse gas emission factors for electricity grids, cloud compute, and industrial activities.
-
-- **[Electricity Maps (Contribution & Zone Data)](https://github.com)**  
-  Open-source parsers and grid carbon intensity models powering real-time electricity carbon intensity tracking across global cloud regions.
-
-- **[BOAVIZTA API / Boagent](https://github.com)**  
-  Open-source API and lifecycle assessment (LCA) engine calculating both operational and embodied manufacturing carbon impacts of cloud servers and hardware.
-
-- **[Carbontracker](https://github.com)**  
-  Open-source tool for tracking and predicting the energy consumption and carbon footprint of training deep learning models in cloud environments.
-
-- **[OpenCost (Sustainability & FinOps Integrations)](https://github.com)**  
-  CNCF vendor-neutral Kubernetes cost and resource allocation engine frequently paired with Kepler to correlate FinOps spend with GreenOps carbon metrics.
-
-### Additional Strong Open-Source Options
-
-- **[Prometheus](https://github.com)** and **[Grafana](https://github.com)** for scraping, storing, and visualizing real-time pod and node wattage/CO2e dashboards.
-- **[KEDA (Kubernetes Event-driven Autoscaling)](https://github.com)** with carbon-aware scalers to scale workloads dynamically based on regional grid carbon intensity.
-- **[OpenTelemetry Collector](https://github.com)** for standardizing infrastructure energy and sustainability telemetry pipelines.
-- **[WattTime](https://github.com)** open grid emissions integrations for automated marginal emissions workload shifting.
-- Many community **FinOps + GreenOps** exporters for unifying cloud billing CO2e metrics with Kubernetes resource utilization.
-
-**Frameworks for building custom systems**: Combine **Kepler**, **Cloud Carbon Footprint**, **Green Software Foundation Impact Framework**, and **Prometheus + Grafana** with **Carbon Aware SDK** for end-to-end cloud sustainability observability.
-
-## How to Contribute
-
-1. Fork the repo.
-2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
-
-Star the repo if you find it useful!
-
-## Disclaimer
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-- Carbon estimation methodologies vary across grid intensity sources (location-based vs. market-based Scope 2) and embodied hardware assumptions.
-- Regulatory ESG disclosures (CSRD, SEC, ISSB) require third-party verification and audit-grade data governance.
-
----
-
-**Made for GreenOps practitioners, FinOps teams, SREs, and sustainability engineers.**  
+## Top Cloud Sustainability & Carbon Metrics Ecosystem
+
+
+
+**Curated List of SaaS Products & Open-Source GitHub Projects**  
+
+*Focused on Cloud Carbon Footprint Tracking, GreenOps, Software Carbon Intensity (SCI) & ESG Reporting*  
+
+**Last updated: December 2026**
+
+
+
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Cloud Sustainability & Carbon Metrics**. These tools measure, attribute, optimize, and report cloud infrastructure energy consumption, Scope 1–3 emissions, carbon-aware workload scheduling, and Software Carbon Intensity (SCI) across AWS, Azure, GCP, and Kubernetes clusters.
+
+
+
+**Examples** include Dynatrace Environmental Metrics, Persefoni, Watershed, Cloud Carbon Footprint, Greenpixie, Climatiq, Patch, Microsoft Sustainability Manager, Salesforce Net Zero Cloud, and Sweep (the category leaders). 
+
+
+
+**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, hardware power telemetry, Kubernetes carbon estimation, and carbon-aware computing — ideal for FinOps/GreenOps teams, SREs, and sustainability engineers building transparent environmental reporting.
+
+
+
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+
+
+## Table of Contents
+
+- [SaaS/Hosted Platforms](#saashosted-platforms)
+
+- [Open-Source GitHub Projects](#open-source-github-projects)
+
+- [How to Contribute](#how-to-contribute)
+
+- [Disclaimer](#disclaimer)
+
+
+
+## SaaS/Hosted Platforms
+
+
+
+- **[Microsoft Sustainability Manager](https://microsoft.com)**  
+
+  Unified cloud sustainability and ESG data intelligence platform integrated with Microsoft Cloud for Sustainability and Azure Emissions Impact Dashboard.
+
+
+
+- **[Salesforce Net Zero Cloud](https://salesforce.com)**  
+
+  Enterprise sustainability management and Scope 1, 2, and 3 carbon accounting platform with automated supplier emissions tracking and ESG disclosure workflows.
+
+
+
+- **[Dynatrace Carbon Impact / Environmental Metrics](https://dynatrace.com)**  
+
+  Real-time observability-driven cloud carbon footprint calculator that converts infrastructure utilization telemetry into actionable CO2e and energy metrics.
+
+
+
+- **[Watershed](https://watershed.com)**  
+
+  Enterprise climate platform for measuring, reporting, and reducing corporate and cloud supply chain carbon emissions with audit-grade granularity.
+
+
+
+- **[Persefoni](https://persefoni.com)**  
+
+  AI-assisted climate management and carbon accounting SaaS built around the GHG Protocol and PCAF standards for enterprise ESG disclosures.
+
+
+
+- **[Sweep](https://sweep.net)**  
+
+  Collaborative sustainability data management platform enabling enterprises to track, model, and reduce value-chain and IT carbon footprints.
+
+
+
+- **[Climatiq](https://climatiq.io)**  
+
+  Embedded carbon calculation API converting cloud compute, storage, network, and business activity data into verified CO2e emissions.
+
+
+
+- **[Greenpixie](https://greenpixie.com)**  
+
+  Cloud sustainability analytics platform providing granular, real-time AWS, Azure, and GCP carbon emissions data aligned with FinOps workflows.
+
+
+
+- **[Patch](https://patch.io)**  
+
+  API-first carbon removal and climate action infrastructure enabling software platforms to embed verified carbon credit purchasing and neutralization.
+
+
+
+
+
+## Open-Source GitHub Projects
+
+
+
+- **[Cloud Carbon Footprint](https://github.com)**  
+
+  Leading open-source tool from Thoughtworks that estimates energy usage (kWh) and carbon emissions (MTCO2e) across AWS, Google Cloud, and Microsoft Azure billing data.
+
+
+
+- **[Kepler (Kubernetes-based Efficient Power Level Exporter)](https://github.com)**  
+
+  CNCF sandbox project using eBPF and hardware performance counters to export real-time pod, container, and node power consumption metrics to Prometheus.
+
+
+
+- **[Scaphandre](https://github.com)**  
+
+  Rust-based metrology agent dedicated to measuring server and virtual machine electrical power consumption via Intel RAPL and exporting metrics for GreenOps.
+
+
+
+- **[CodeCarbon](https://github.com)**  
+
+  Lightweight Python package that estimates and tracks the carbon dioxide emissions produced by cloud or local compute infrastructure during AI/ML training and execution.
+
+
+
+- **[Carbon Aware SDK (Green Software Foundation)](https://github.com)**  
+
+  Open-source CLI and WebAPI from the Green Software Foundation that shifts and schedules workloads to times and cloud regions with the cleanest grid electricity.
+
+
+
+- **[Impact Framework (Green Software Foundation)](https://github.com)**  
+
+  Composable, manifest-driven modeling engine for calculating Software Carbon Intensity (SCI) and environmental impacts from raw telemetry plugins.
+
+
+
+- **[Kube-green](https://github.com)**  
+
+  Kubernetes operator that automatically scales down or suspends non-production pods and deployments during off-hours to cut cloud energy waste and carbon emissions.
+
+
+
+- **[PowerAPI](https://github.com)**  
+
+  Software-defined power meter middleware that estimates real-time energy consumption of software processes and containers without dedicated hardware meters.
+
+
+
+- **[EcoCI](https://github.com)**  
+
+  Open-source GitHub Actions and GitLab CI plugin for measuring the energy consumption and carbon footprint of continuous integration pipelines.
+
+
+
+- **[Green Metrics Tool](https://github.com)**  
+
+  Comprehensive benchmarking suite for measuring, comparing, and visualizing the energy and carbon footprint of containerized software architectures.
+
+
+
+- **[Tracarbon](https://github.com)**  
+
+  Python library and CLI that tracks device and cloud instance energy usage and converts it into carbon emissions using real-time grid carbon intensity APIs.
+
+
+
+- **[Climatiq Open Emission Factors DB](https://github.com)**  
+
+  Community-maintained open dataset of vetted greenhouse gas emission factors for electricity grids, cloud compute, and industrial activities.
+
+
+
+- **[Electricity Maps (Contribution & Zone Data)](https://github.com)**  
+
+  Open-source parsers and grid carbon intensity models powering real-time electricity carbon intensity tracking across global cloud regions.
+
+
+
+- **[BOAVIZTA API / Boagent](https://github.com)**  
+
+  Open-source API and lifecycle assessment (LCA) engine calculating both operational and embodied manufacturing carbon impacts of cloud servers and hardware.
+
+
+
+- **[Carbontracker](https://github.com)**  
+
+  Open-source tool for tracking and predicting the energy consumption and carbon footprint of training deep learning models in cloud environments.
+
+
+
+- **[OpenCost (Sustainability & FinOps Integrations)](https://github.com)**  
+
+  CNCF vendor-neutral Kubernetes cost and resource allocation engine frequently paired with Kepler to correlate FinOps spend with GreenOps carbon metrics.
+
+
+
+### Additional Strong Open-Source Options
+
+
+
+- **[Prometheus](https://github.com)** and **[Grafana](https://github.com)** for scraping, storing, and visualizing real-time pod and node wattage/CO2e dashboards.
+
+- **[KEDA (Kubernetes Event-driven Autoscaling)](https://github.com)** with carbon-aware scalers to scale workloads dynamically based on regional grid carbon intensity.
+
+- **[OpenTelemetry Collector](https://github.com)** for standardizing infrastructure energy and sustainability telemetry pipelines.
+
+- **[WattTime](https://github.com)** open grid emissions integrations for automated marginal emissions workload shifting.
+
+- Many community **FinOps + GreenOps** exporters for unifying cloud billing CO2e metrics with Kubernetes resource utilization.
+
+
+
+**Frameworks for building custom systems**: Combine **Kepler**, **Cloud Carbon Footprint**, **Green Software Foundation Impact Framework**, and **Prometheus + Grafana** with **Carbon Aware SDK** for end-to-end cloud sustainability observability.
+
+
+
+## How to Contribute
+
+
+
+1. Fork the repo.
+
+2. Add/edit entries in `README.md` (follow existing format).
+
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+
+4. Submit PR with a short explanation.
+
+
+
+Star the repo if you find it useful!
+
+
+
+## Disclaimer
+
+
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+
+- Carbon estimation methodologies vary across grid intensity sources (location-based vs. market-based Scope 2) and embodied hardware assumptions.
+
+- Regulatory ESG disclosures (CSRD, SEC, ISSB) require third-party verification and audit-grade data governance.
+
+
+
+---
+
+
+
+**Made for GreenOps practitioners, FinOps teams, SREs, and sustainability engineers.**  
+
 Let's make cloud computing more transparent, energy-efficient, and low-carbon.

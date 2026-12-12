@@ -1,4 +1,4 @@
-﻿# Awesome-Cloud-Sustainability-Carbon-Metrics
+# Awesome-Cloud-Sustainability-Carbon-Metrics
 
 $repo_name = 'Awesome-Cloud-Sustainability-Carbon-Metrics'
 
@@ -190,7 +190,7 @@ An exhaustive directory of open-source tools for building, evaluating, and runni
 
 
 
-Every repository below is **sorted by live GitHub Stars_Count in descending order** and features a social Stars_Badge directly linking to its stargazers page:
+Every repository below is **sorted by live GitHub_Stars_Count in descending order** and features a social Stars_Badge directly linking to its stargazers page:
 
 
 
@@ -547,7 +547,7 @@ The global sustainability management software market is valued at **$3.8Bâ€�
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
 - **[OpenCost (Sustainability & FinOps Integrations)](https://github.com/opencost/opencost)** [![GitHub Repo stars](https://img.shields.io/github/stars/opencost/opencost?style=social&color=white)](https://github.com/opencost/opencost/stargazers)  
   CNCF incubating vendor-neutral Kubernetes cost and resource allocation engine frequently paired with Kepler to correlate FinOps spend with GreenOps carbon metrics.
@@ -652,3 +652,12 @@ Thank you for exploring **Awesome Cloud Sustainability & Carbon Metrics**! ðŸ�
 
 ## â­ Star History
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Sustainability-Carbon-Metrics&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Sustainability-Carbon-Metrics&type=date&legend=top-left)
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Cloud-Sustainability-Carbon-Metrics&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Cloud-Sustainability-Carbon-Metrics_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Cloud-Sustainability-Carbon-Metrics_growth.svg">
+  </picture>
+</a>

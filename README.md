@@ -517,59 +517,17 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Microsoft Sustainability Manager](https://microsoft.com)**  
-
-  Unified cloud sustainability and ESG data intelligence platform integrated with Microsoft Cloud for Sustainability and Azure Emissions Impact Dashboard.
-
-
-
-- **[Salesforce Net Zero Cloud](https://salesforce.com)**  
-
-  Enterprise sustainability management and Scope 1, 2, and 3 carbon accounting platform with automated supplier emissions tracking and ESG disclosure workflows.
-
-
-
-- **[Dynatrace Carbon Impact / Environmental Metrics](https://dynatrace.com)**  
-
-  Real-time observability-driven cloud carbon footprint calculator that converts infrastructure utilization telemetry into actionable CO2e and energy metrics.
-
-
-
-- **[Watershed](https://watershed.com)**  
-
-  Enterprise climate platform for measuring, reporting, and reducing corporate and cloud supply chain carbon emissions with audit-grade granularity.
-
-
-
-- **[Persefoni](https://persefoni.com)**  
-
-  AI-assisted climate management and carbon accounting SaaS built around the GHG Protocol and PCAF standards for enterprise ESG disclosures.
-
-
-
-- **[Sweep](https://sweep.net)**  
-
-  Collaborative sustainability data management platform enabling enterprises to track, model, and reduce value-chain and IT carbon footprints.
-
-
-
-- **[Climatiq](https://climatiq.io)**  
-
-  Embedded carbon calculation API converting cloud compute, storage, network, and business activity data into verified CO2e emissions.
-
-
-
-- **[Greenpixie](https://greenpixie.com)**  
-
-  Cloud sustainability analytics platform providing granular, real-time AWS, Azure, and GCP carbon emissions data aligned with FinOps workflows.
-
-
-
-- **[Patch](https://patch.io)**  
-
-  API-first carbon removal and climate action infrastructure enabling software platforms to embed verified carbon credit purchasing and neutralization.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Sustainability Manager](https://microsoft.com)** | Unified cloud sustainability and ESG data intelligence platform integrated with Microsoft Cloud for Sustainability and Azure Emissions Impact Dashboard. | **$4,000 / tenant / month** (~$48,000/year) for Essentials; $12,000/mo for Premium. | **30-day free trial** (up to 25 user allocations, 3–10 GB Dataverse DB, ~20 GB file, 2–12 GB log storage; requires Microsoft Entra ID). | **~$245B+ annual revenue** (Public: MSFT) |
+| **[Salesforce Net Zero Cloud](https://salesforce.com)** | Enterprise sustainability management and Scope 1, 2, and 3 carbon accounting platform with automated supplier emissions tracking and ESG disclosure workflows. | **$48,000 / year** for Starter; $210,000/year for Growth. | **30-day free trial** (pre-loaded sample data, restricted external ERP/multi-site feeds, standard Salesforce API/storage governor limits). | **~$35B+ annual revenue** (Public: CRM) |
+| **[Dynatrace Carbon Impact / Environmental Metrics](https://dynatrace.com)** | Real-time observability-driven cloud carbon footprint calculator that converts infrastructure utilization telemetry into actionable CO2e and energy metrics. | **$7 / host / month** ($0.01/host-hr) for Foundation & Discovery; $29/mo for Infrastructure. | **15-day free trial** (full platform & Grail data lakehouse evaluation; no perpetual free tier). | **~$2.01B annual revenue** (Public: DT) |
+| **[Watershed](https://watershed.com)** | Enterprise climate platform for measuring, reporting, and reducing corporate and cloud supply chain carbon emissions with audit-grade granularity. | **$37,000–$50,000+ / year** (mid-market starting contracts; ~$70K median). | **No self-serve free trial** (free public CEDA emissions database tool only; full platform requires sales demo/contract). | **$1.8B valuation** (~$200M raised) |
+| **[Persefoni](https://persefoni.com)** | AI-assisted climate management and carbon accounting SaaS built around the GHG Protocol and PCAF standards for enterprise ESG disclosures. | **$55,000 / year** (for companies under $250M revenue; scales by revenue band). | **Free forever (Persefoni Pro)**: **1 user**, annual Scope 1–3 footprint calculation, historical reporting, and AI Copilot (no multi-user or automated supplier workflows). | **$300M–$450M valuation** (~$179M–$198M raised) |
+| **[Sweep](https://sweep.net)** | Collaborative sustainability data management platform enabling enterprises to track, model, and reduce value-chain and IT carbon footprints. | **$250–$850 / month** (~€3,000–€10,000+/year est. entry tier; scales by entity/CSRD scope). | **No self-serve free trial** (requires booking a sales demo for custom evaluation). | **~$100M raised** (~€9.5M–€50M+ est. ARR) |
+| **[Patch](https://patch.io)** | API-first carbon removal and climate action infrastructure enabling software platforms to embed verified carbon credit purchasing and neutralization. | **Transaction/take-rate model** (commissions on carbon credit purchases + custom enterprise agreements). | **Free developer sandbox** (non-production API testing for project lists and estimates; live credit retirement requires commercial agreement). | **~$28.8M–$33.3M est. ARR** (~$80.3M raised) |
+| **[Climatiq](https://climatiq.io)** | Embedded carbon calculation API converting cloud compute, storage, network, and business activity data into verified CO2e emissions. | **€10,000 / year** for Team plan (annual credit-based scaling). | **Free forever (Starter)**: **1 user**, basic API/Data Explorer testing and capped PCF/activity calculations (no commercial redistribution). | **$50M–$100M est. valuation** (~$19.5M raised, $1M–$10M est. ARR) |
+| **[Greenpixie](https://greenpixie.com)** | Cloud sustainability analytics platform providing granular, real-time AWS, Azure, and GCP carbon emissions data aligned with FinOps workflows. | **Custom enterprise quote** (usage-based pricing scaled by AWS/Azure/GCP cloud footprint). | **Free beta / Data Explorer access** (limited compute data & API evaluation via GreenOps Academy/Data Explorer). | **~$7.5M+ raised** (<$1M est. ARR) |
 
 
 

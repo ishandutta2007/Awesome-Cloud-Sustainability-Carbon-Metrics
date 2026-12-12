@@ -547,7 +547,7 @@ The global sustainability management software market is valued at **$3.8Bâ€�
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub Stars_Count (descending):
+Sorted by GitHub_Stars_Count (descending):
 
 - **[OpenCost (Sustainability & FinOps Integrations)](https://github.com/opencost/opencost)** [![GitHub Repo stars](https://img.shields.io/github/stars/opencost/opencost?style=social&color=white)](https://github.com/opencost/opencost/stargazers)  
   CNCF incubating vendor-neutral Kubernetes cost and resource allocation engine frequently paired with Kepler to correlate FinOps spend with GreenOps carbon metrics.

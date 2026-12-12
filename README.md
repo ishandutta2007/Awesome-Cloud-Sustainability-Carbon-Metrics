@@ -732,3 +732,12 @@ Star the repo if you find it useful!
 **Made for GreenOps practitioners, FinOps teams, SREs, and sustainability engineers.**  
 
 Let's make cloud computing more transparent, energy-efficient, and low-carbon.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Cloud-Sustainability-Carbon-Metrics&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Cloud-Sustainability-Carbon-Metrics_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Cloud-Sustainability-Carbon-Metrics_growth.svg">
+  </picture>
+</a>

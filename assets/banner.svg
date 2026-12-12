@@ -1,0 +1,53 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06141B"/>
+      <stop offset="50%" stop-color="#0B252E"/>
+      <stop offset="100%" stop-color="#0A1F1C"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0.2" cy="0.3" r="0.5">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0.82" cy="0.7" r="0.5">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#10B981" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Ambient Orbs (Background) -->
+  <circle cx="240" cy="96" r="180" fill="url(#glowLeft)">
+    <animate attributeName="cx" values="240;280;240" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="96;120;96" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="960" cy="220" r="200" fill="url(#glowRight)">
+    <animate attributeName="cx" values="960;920;960" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="220;190;220" dur="10s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Subtle Animated Carbon/Energy Wave (Background) -->
+  <path d="M0 250 Q 300 210 600 250 T 1200 250" stroke="#10B981" stroke-opacity="0.25" stroke-width="2" fill="none">
+    <animate attributeName="d" values="M0 250 Q 300 210 600 250 T 1200 250; M0 250 Q 300 280 600 240 T 1200 250; M0 250 Q 300 210 600 250 T 1200 250" dur="7s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0 270 Q 300 300 600 265 T 1200 270" stroke="#06B6D4" stroke-opacity="0.2" stroke-width="1.5" fill="none">
+    <animate attributeName="d" values="M0 270 Q 300 300 600 265 T 1200 270; M0 270 Q 300 240 600 275 T 1200 270; M0 270 Q 300 300 600 265 T 1200 270" dur="9s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Foreground Title & Subtitle (Always Crisp & Unobstructed) -->
+  <g>
+    <text x="600" y="138" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">
+      Awesome Cloud Sustainability &amp; Carbon Metrics
+    </text>
+    <text x="600" y="182" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#A7F3D0">
+      Curated SaaS Platforms, Open-Source GreenOps Tooling &amp; SCI Frameworks
+    </text>
+    <rect x="460" y="210" width="280" height="3" rx="1.5" fill="#10B981" fill-opacity="0.8"/>
+  </g>
+</svg>
